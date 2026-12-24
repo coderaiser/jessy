@@ -135,6 +135,7 @@ test('jessy: "/" at the beginning', (t) => {
 
 test('jessy: result: value from function', (t) => {
     const fn = stub();
+    
     fn.hello = 'world';
     
     const result = jessy('hello', fn);
