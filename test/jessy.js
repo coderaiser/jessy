@@ -1,4 +1,4 @@
-import test from 'supertape';
+import {test, stub} from 'supertape';
 import {tryCatch} from 'try-catch';
 import {jessy} from '../lib/jessy.js';
 
@@ -130,5 +130,16 @@ test('jessy: "/" at the beginning', (t) => {
     const actual = jessy('/hello/world', '/', obj);
     
     t.equal(actual, 'hello');
+    t.end();
+});
+
+test('jessy: result: value from function', (t) => {
+    const fn = stub();
+    fn.hello = 'world';
+    
+    const result = jessy('hello', fn);
+    const expected = 'world';
+    
+    t.equal(result, expected);
     t.end();
 });
