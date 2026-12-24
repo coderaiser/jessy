@@ -1,3 +1,12 @@
+2026.12.24, v5.0.2
+
+fix:
+- 2514555 jessy: function as input
+
+feature:
+- db4a327 jessy: supertape v13.6.2
+- c8bb37e jessy: eslint-plugin-putout v32.1.1
+
 2026.03.05, v5.0.1
 
 fix:
